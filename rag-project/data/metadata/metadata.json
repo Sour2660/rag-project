@@ -1,0 +1,154 @@
+[
+    {
+        "id": "d3ece8ca-9f8c-4558-baf8-b3439336849e",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 1,
+        "created_at": "2026-12-03T10:57:17.799064",
+        "text": "SB\nLocation\nBengaluru, Karnataka\nPhone\n9146262660\nEmail\nsourbasarikatti302@gmail\n.com\nLinkedIn\nlinkedin.com/in/sourabh-\ndinkar-basarikatti-\n16984917a\nGitHub\ngithub.com/Sour2660\nSourabh Basarikatti\nFull-Stack Developer\nWith 6 years of experience in the IT industry, I specialize in MERN and\nFull-Stack development, leveraging System Design, Python, Docker,\nKubernetes, GitHub Actions (CI/CD), and AWS for scalable and efficient\ndeployments. My expertise lies in understanding client and product\nrequirements and delivering tailored, reliable software solutions.\nI have extensive hands-on experience building responsive single-page\napplications (SPAs) using HTML5, CSS3, Bootstrap, Material UI,\nTypeScript, and JavaScript (ES6+), with a strong focus on React.js. My\nReact skills include props, Redux, Higher-Order Components (HOCs),\ncustom Hooks, state management, Context API, code splitting, and lazy\nloading for optimized performance.\nAdditionally, I excel in client interaction, requirements analys"
+    },
+    {
+        "id": "2c077722-6543-45df-8657-897eade3b6a0",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 3,
+        "created_at": "2026-12-03T10:57:17.799088",
+        "text": "SS3\nFrontend Development React.js (Props, Hooks, Context API, HOCs, Lazy Loading, Code Splitting), Redux,\nReact Router, Vite, Bootstrap, Material UI\nBackend & Real-Time Node.js, Express.js, FastAPI, Django, Celery, RESTful APIs, Microservices,\nWebSocket, Socket.IO, JWT, OAuth (Passport.js)\nProgramming Languages JavaScript (ES6+), TypeScript, Python, HTML5, CSS3\nFrontend Development React.js (Props, Hooks, Context API, HOCs, Lazy Loading, Code Splitting), Redux,\nReact Router, Vite, Bootstrap, Material UI\nBackend & Real-Time Node.js, Express.js, FastAPI, Celery, RESTful APIs, Microservices, WebSocket,\nSocket.IO, JWT, OAuth (Passport.js)\nSystem Design &\nArchitecture\nSystem Design (HLD & LLD), Scalable Microservices, Event-Driven Architecture, Multi-\nTenant SaaS, Distributed Task Queues, API Rate Limiting\nDatabases MongoDB (Schema Design, Indexing, Aggregation Pipelines), PostgreSQL, MySQL\nGenerative AI & LLMs Prompt Engineering, LangChain, Pinecone (Vector DB), RAG Basics, Vector\nEmbeddin"
+    },
+    {
+        "id": "0feac724-91b3-4832-8506-9bd37eb6d6a0",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 4,
+        "created_at": "2026-12-03T10:57:17.799092",
+        "text": "ate Limiting\nDatabases MongoDB (Schema Design, Indexing, Aggregation Pipelines), PostgreSQL, MySQL\nGenerative AI & LLMs Prompt Engineering, LangChain, Pinecone (Vector DB), RAG Basics, Vector\nEmbeddings, LLM API Integration\nAWS Cloud Services EC2, ECS, EKS, Fargate, Lambda, S3, RDS, API Gateway, Route 53, Cognito, SES,\nIAM, Security Groups\nDevOps & Containers Docker, Docker Compose, Kubernetes (NKP, EKS, Kubernetes APIs), Prometheus,\nGitHub Actions, GitLab CI/CD, Jenkins\nAPI, Testing & Tools Swagger, Postman, Jest, React Testing Library, Git, GitHub, Jira, Babel, NPM, Yarn,\nAgile / Scrum\nWork Experience\nOrganization Role Tenure\nNutanix Senior Software Engineer Jul 2026 \u2013 Present\nEli Lilly and Company Software Engineer Sep 2025 \u2013 Apr 2026\nDatamatics Global Services Ltd. Software Consultant Aug 2023 \u2013 May 2025\nAudviklabs Technical Developer Dec 2022 \u2013 Jul 2023\nZensar Application Developer Feb 2020 \u2013 Nov 2022\nProjects\nI. nucloud-health-check-services\nTech Stack: Python, Kubernetes (NKP),"
+    },
+    {
+        "id": "58b79bdc-2ed2-4bff-9502-1fa5bb12fbda",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 5,
+        "created_at": "2026-12-03T10:57:17.799096",
+        "text": "Aug 2023 \u2013 May 2025\nAudviklabs Technical Developer Dec 2022 \u2013 Jul 2023\nZensar Application Developer Feb 2020 \u2013 Nov 2022\nProjects\nI. nucloud-health-check-services\nTech Stack: Python, Kubernetes (NKP), Kubernetes APIs, Prometheus, Celery, MongoDB, Jarvis\nAutomated infrastructure health monitoring and remediation microservice platform for Kubernetes\nclusters.\nRoles & Responsibilities\nPage 2 of 4\nDesigned and developed Python-based monitoring and resolution services for cloud infrastructure\nhealth checks.\nEngineered NKP Kubernetes integration components including Prometheus alert classification,\nautomated remediation pipelines (disable \u2192 resolve \u2192 enable), and Jarvis inventory\nsynchronization.\nImplemented end-to-end workflows for detecting, resolving, and validating cluster health using\nKubernetes APIs and real-time data scraping.\nEnsured system reliability through comprehensive automated testing, robust error handling, and\nMongoDB-backed Celery task processing.\nII. Formulary Lens\nTech Sta"
+    },
+    {
+        "id": "dba462f5-0abd-4455-ab2e-16408fb981e0",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 6,
+        "created_at": "2026-12-03T10:57:17.799100",
+        "text": "etes APIs and real-time data scraping.\nEnsured system reliability through comprehensive automated testing, robust error handling, and\nMongoDB-backed Celery task processing.\nII. Formulary Lens\nTech Stack: React.js, TypeScript, Vite, Python FastAPI, Custom React Hooks, RESTful APIs\nWeb-based pharmaceutical formulary management platform built for Relationship Managers and\nOperations teams.\nRoles & Responsibilities\nBuilt the frontend and backend integration layers using React.js, TypeScript, Vite, and Python\nFastAPI.\nDeveloped reusable custom React hooks (useFormulensApi) featuring centralized error\nhandling, AbortController-based request cancellation, and configurable timeout management.\nImplemented payer-aware access control, credential-based CORS authentication, and multi-\nformat API response parsing (JSON, FormData, Blob).\nIntegrated real-time toast notifications and dynamic data grid visualizations to streamline\noperational workflows.\nIII. Rehlat Online Services\nTech Stack: Node.js, E"
+    },
+    {
+        "id": "fb5afc91-2948-47b2-98db-aa42e95dcf8f",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 7,
+        "created_at": "2026-12-03T10:57:17.799103",
+        "text": "se parsing (JSON, FormData, Blob).\nIntegrated real-time toast notifications and dynamic data grid visualizations to streamline\noperational workflows.\nIII. Rehlat Online Services\nTech Stack: Node.js, Express.js, React.js, WebSocket, Socket.IO, Event-Driven Architecture\nMulti-tenant travel SaaS platform powering enterprise and consumer booking engines across Kuwait,\nUAE, KSA, and Egypt.\nRoles & Responsibilities\nEngineered a real-time event-driven architecture using WebSocket and Socket.IO to support\nthousands of concurrent user sessions.\nImplemented bi-directional flight fare streaming, live hotel inventory updates, and multi-currency\nbilling workflows across multi-tenant portals.\nIV. Ohio UI Insurance Application\nTech Stack: MongoDB, Express.js, React.js, Node.js (MERN), RESTful APIs\nFull-stack web platform assisting unemployed individuals in registering for and managing\nunemployment insurance benefits.\nRoles & Responsibilities\nPage 3 of 4\nDesigned and developed a responsive React user"
+    },
+    {
+        "id": "ac6a8a41-c686-413b-a902-2b84bb5c6296",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 8,
+        "created_at": "2026-12-03T10:57:17.799107",
+        "text": "tack web platform assisting unemployed individuals in registering for and managing\nunemployment insurance benefits.\nRoles & Responsibilities\nPage 3 of 4\nDesigned and developed a responsive React user interface and scalable Node.js/Express\nbackend handling user registration, eligibility checks, and benefits disbursement.\nImplemented secure RESTful APIs for data exchange with end-to-end form validation and\nstructured error handling.\nBuilt reusable state-managed React components and optimized MongoDB database schemas to\nstreamline workflows for applicants and support teams.\nRoles & Responsibilities\nDeveloped responsive single-page applications (SPAs) and converted Figma/Adobe XD wireframes\ninto pixel-perfect interfaces using React.js, HTML5, CSS3, Bootstrap, Material UI, and media\nqueries.\nBuilt modular, DRY component libraries using advanced React features including custom Hooks,\nContext API, Redux state management, and React Router.\nImproved frontend performance across enterprise web ap"
+    },
+    {
+        "id": "31a5ceb7-db5b-492e-add3-2f28e4778d91",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 9,
+        "created_at": "2026-12-03T10:57:17.799110",
+        "text": "ilt modular, DRY component libraries using advanced React features including custom Hooks,\nContext API, Redux state management, and React Router.\nImproved frontend performance across enterprise web apps by implementing lazy loading and route-\nlevel code splitting.\nDesigned and developed scalable microservices and RESTful APIs using Node.js, Express.js, and\nFastAPI following clean architecture principles.\nImplemented secure authentication and API protection using JWT, OAuth strategies via Passport.js\nmiddleware, CORS policies, and rate limiting.\nDesigned high-volume MongoDB schemas and optimized API response times using compound\nindexes and aggregation pipelines.\nIntegrated third-party services and APIs including payment gateways, Firebase, and SendGrid, and\nmanaged automated API test suites in Postman.\nImplemented unit and integration testing using Jest and React Testing Library to maintain code\nreliability across releases.\nContainerized multi-service applications using Dockerfiles and"
+    },
+    {
+        "id": "5f629a4a-d40f-40aa-926e-14c6446381d1",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 10,
+        "created_at": "2026-12-03T10:57:17.799114",
+        "text": "s in Postman.\nImplemented unit and integration testing using Jest and React Testing Library to maintain code\nreliability across releases.\nContainerized multi-service applications using Dockerfiles and Docker Compose for consistent\ndevelopment, testing, and production environments.\nIntegrated automated build, deployment, and rollback CI/CD pipelines using GitHub Actions, Jenkins,\nand GitLab CI/CD alongside Git branching and pull-request workflows.\nDeployed and managed cloud infrastructure on AWS EC2 (with IAM roles and Security Groups), S3\nbuckets (with lifecycle policies), and Route 53 DNS routing and health checks.\nCollaborated actively in Agile/Scrum ceremonies including Sprint Planning, daily stand-ups, code\nreviews, and retrospectives.\nPage 4 of 4"
+    },
+    {
+        "id": "7cf2fc05-bd4b-431d-8182-5ae354d7342f",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 1,
+        "created_at": "2026-12-03T12:55:20.884018",
+        "text": "SB\nLocation\nBengaluru, Karnataka\nPhone\n9146262660\nEmail\nsourbasarikatti302@gmail\n.com\nLinkedIn\nlinkedin.com/in/sourabh-\ndinkar-basarikatti-\n16984917a\nGitHub\ngithub.com/Sour2660\nSourabh Basarikatti\nFull-Stack Developer\nWith 6 years of experience in the IT industry, I specialize in MERN and\nFull-Stack development, leveraging System Design, Python, Docker,\nKubernetes, GitHub Actions (CI/CD), and AWS for scalable and efficient\ndeployments. My expertise lies in understanding client and product\nrequirements and delivering tailored, reliable software solutions.\nI have extensive hands-on experience building responsive single-page\napplications (SPAs) using HTML5, CSS3, Bootstrap, Material UI,\nTypeScript, and JavaScript (ES6+), with a strong focus on React.js. My\nReact skills include props, Redux, Higher-Order Components (HOCs),\ncustom Hooks, state management, Context API, code splitting, and lazy\nloading for optimized performance.\nAdditionally, I excel in client interaction, requirements analys"
+    },
+    {
+        "id": "314d1e01-7c49-4890-931b-f9fdb3da8c7a",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 2,
+        "created_at": "2026-12-03T12:55:20.884036",
+        "text": "igher-Order Components (HOCs),\ncustom Hooks, state management, Context API, code splitting, and lazy\nloading for optimized performance.\nAdditionally, I excel in client interaction, requirements analysis, and\ncross-functional team coordination, ensuring smooth collaboration\nbetween development, QA, and DevOps teams. My backend proficiency\nincludes Node.js, Express.js, FastAPI, Django, Celery, MongoDB,\nPostgreSQL, and MySQL, alongside Postman and Swagger for API\ntesting and real-time technologies (WebSocket, Socket.IO) to build\nrobust web architectures.\nEducation\nB.Tech | Sanjeevan Engineering & Technology Institute\nPUC | N B Patil Jr College\nSSLC | STVS, Shivange\nPage 1 of 4\nTechnical Skills\nCategory Skills & Technologies\nProgramming Languages Python, JavaScript (ES6+), TypeScript, HTML5, CSS3\nFrontend Development React.js (Props, Hooks, Context API, HOCs, Lazy Loading, Code Splitting), Redux,\nReact Router, Vite, Bootstrap, Material UI\nBackend & Real-Time Node.js, Express.js, FastAPI, D"
+    },
+    {
+        "id": "d58b5c70-20c2-42a5-a027-bf52b9d5e201",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 3,
+        "created_at": "2026-12-03T12:55:20.884043",
+        "text": "SS3\nFrontend Development React.js (Props, Hooks, Context API, HOCs, Lazy Loading, Code Splitting), Redux,\nReact Router, Vite, Bootstrap, Material UI\nBackend & Real-Time Node.js, Express.js, FastAPI, Django, Celery, RESTful APIs, Microservices,\nWebSocket, Socket.IO, JWT, OAuth (Passport.js)\nProgramming Languages JavaScript (ES6+), TypeScript, Python, HTML5, CSS3\nFrontend Development React.js (Props, Hooks, Context API, HOCs, Lazy Loading, Code Splitting), Redux,\nReact Router, Vite, Bootstrap, Material UI\nBackend & Real-Time Node.js, Express.js, FastAPI, Celery, RESTful APIs, Microservices, WebSocket,\nSocket.IO, JWT, OAuth (Passport.js)\nSystem Design &\nArchitecture\nSystem Design (HLD & LLD), Scalable Microservices, Event-Driven Architecture, Multi-\nTenant SaaS, Distributed Task Queues, API Rate Limiting\nDatabases MongoDB (Schema Design, Indexing, Aggregation Pipelines), PostgreSQL, MySQL\nGenerative AI & LLMs Prompt Engineering, LangChain, Pinecone (Vector DB), RAG Basics, Vector\nEmbeddin"
+    },
+    {
+        "id": "49e4d45f-6624-439d-986c-4240fa331f34",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 4,
+        "created_at": "2026-12-03T12:55:20.884048",
+        "text": "ate Limiting\nDatabases MongoDB (Schema Design, Indexing, Aggregation Pipelines), PostgreSQL, MySQL\nGenerative AI & LLMs Prompt Engineering, LangChain, Pinecone (Vector DB), RAG Basics, Vector\nEmbeddings, LLM API Integration\nAWS Cloud Services EC2, ECS, EKS, Fargate, Lambda, S3, RDS, API Gateway, Route 53, Cognito, SES,\nIAM, Security Groups\nDevOps & Containers Docker, Docker Compose, Kubernetes (NKP, EKS, Kubernetes APIs), Prometheus,\nGitHub Actions, GitLab CI/CD, Jenkins\nAPI, Testing & Tools Swagger, Postman, Jest, React Testing Library, Git, GitHub, Jira, Babel, NPM, Yarn,\nAgile / Scrum\nWork Experience\nOrganization Role Tenure\nNutanix Senior Software Engineer Jul 2026 \u2013 Present\nEli Lilly and Company Software Engineer Sep 2025 \u2013 Apr 2026\nDatamatics Global Services Ltd. Software Consultant Aug 2023 \u2013 May 2025\nAudviklabs Technical Developer Dec 2022 \u2013 Jul 2023\nZensar Application Developer Feb 2020 \u2013 Nov 2022\nProjects\nI. nucloud-health-check-services\nTech Stack: Python, Kubernetes (NKP),"
+    },
+    {
+        "id": "3110f883-91a2-48ae-b78d-0dcdb70e2fa9",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 5,
+        "created_at": "2026-12-03T12:55:20.884052",
+        "text": "Aug 2023 \u2013 May 2025\nAudviklabs Technical Developer Dec 2022 \u2013 Jul 2023\nZensar Application Developer Feb 2020 \u2013 Nov 2022\nProjects\nI. nucloud-health-check-services\nTech Stack: Python, Kubernetes (NKP), Kubernetes APIs, Prometheus, Celery, MongoDB, Jarvis\nAutomated infrastructure health monitoring and remediation microservice platform for Kubernetes\nclusters.\nRoles & Responsibilities\nPage 2 of 4\nDesigned and developed Python-based monitoring and resolution services for cloud infrastructure\nhealth checks.\nEngineered NKP Kubernetes integration components including Prometheus alert classification,\nautomated remediation pipelines (disable \u2192 resolve \u2192 enable), and Jarvis inventory\nsynchronization.\nImplemented end-to-end workflows for detecting, resolving, and validating cluster health using\nKubernetes APIs and real-time data scraping.\nEnsured system reliability through comprehensive automated testing, robust error handling, and\nMongoDB-backed Celery task processing.\nII. Formulary Lens\nTech Sta"
+    },
+    {
+        "id": "49e6cf1c-a43f-482b-8e0c-dae267b3893c",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 6,
+        "created_at": "2026-12-03T12:55:20.884056",
+        "text": "etes APIs and real-time data scraping.\nEnsured system reliability through comprehensive automated testing, robust error handling, and\nMongoDB-backed Celery task processing.\nII. Formulary Lens\nTech Stack: React.js, TypeScript, Vite, Python FastAPI, Custom React Hooks, RESTful APIs\nWeb-based pharmaceutical formulary management platform built for Relationship Managers and\nOperations teams.\nRoles & Responsibilities\nBuilt the frontend and backend integration layers using React.js, TypeScript, Vite, and Python\nFastAPI.\nDeveloped reusable custom React hooks (useFormulensApi) featuring centralized error\nhandling, AbortController-based request cancellation, and configurable timeout management.\nImplemented payer-aware access control, credential-based CORS authentication, and multi-\nformat API response parsing (JSON, FormData, Blob).\nIntegrated real-time toast notifications and dynamic data grid visualizations to streamline\noperational workflows.\nIII. Rehlat Online Services\nTech Stack: Node.js, E"
+    },
+    {
+        "id": "c2a4b70a-c1ad-452c-a480-cefa95713a29",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 7,
+        "created_at": "2026-12-03T12:55:20.884060",
+        "text": "se parsing (JSON, FormData, Blob).\nIntegrated real-time toast notifications and dynamic data grid visualizations to streamline\noperational workflows.\nIII. Rehlat Online Services\nTech Stack: Node.js, Express.js, React.js, WebSocket, Socket.IO, Event-Driven Architecture\nMulti-tenant travel SaaS platform powering enterprise and consumer booking engines across Kuwait,\nUAE, KSA, and Egypt.\nRoles & Responsibilities\nEngineered a real-time event-driven architecture using WebSocket and Socket.IO to support\nthousands of concurrent user sessions.\nImplemented bi-directional flight fare streaming, live hotel inventory updates, and multi-currency\nbilling workflows across multi-tenant portals.\nIV. Ohio UI Insurance Application\nTech Stack: MongoDB, Express.js, React.js, Node.js (MERN), RESTful APIs\nFull-stack web platform assisting unemployed individuals in registering for and managing\nunemployment insurance benefits.\nRoles & Responsibilities\nPage 3 of 4\nDesigned and developed a responsive React user"
+    },
+    {
+        "id": "5c5daff0-3134-4779-9568-91c6971c45a0",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 8,
+        "created_at": "2026-12-03T12:55:20.884064",
+        "text": "tack web platform assisting unemployed individuals in registering for and managing\nunemployment insurance benefits.\nRoles & Responsibilities\nPage 3 of 4\nDesigned and developed a responsive React user interface and scalable Node.js/Express\nbackend handling user registration, eligibility checks, and benefits disbursement.\nImplemented secure RESTful APIs for data exchange with end-to-end form validation and\nstructured error handling.\nBuilt reusable state-managed React components and optimized MongoDB database schemas to\nstreamline workflows for applicants and support teams.\nRoles & Responsibilities\nDeveloped responsive single-page applications (SPAs) and converted Figma/Adobe XD wireframes\ninto pixel-perfect interfaces using React.js, HTML5, CSS3, Bootstrap, Material UI, and media\nqueries.\nBuilt modular, DRY component libraries using advanced React features including custom Hooks,\nContext API, Redux state management, and React Router.\nImproved frontend performance across enterprise web ap"
+    },
+    {
+        "id": "f7b08c21-0f31-4356-acd9-3e07f785f12b",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 9,
+        "created_at": "2026-12-03T12:55:20.884067",
+        "text": "ilt modular, DRY component libraries using advanced React features including custom Hooks,\nContext API, Redux state management, and React Router.\nImproved frontend performance across enterprise web apps by implementing lazy loading and route-\nlevel code splitting.\nDesigned and developed scalable microservices and RESTful APIs using Node.js, Express.js, and\nFastAPI following clean architecture principles.\nImplemented secure authentication and API protection using JWT, OAuth strategies via Passport.js\nmiddleware, CORS policies, and rate limiting.\nDesigned high-volume MongoDB schemas and optimized API response times using compound\nindexes and aggregation pipelines.\nIntegrated third-party services and APIs including payment gateways, Firebase, and SendGrid, and\nmanaged automated API test suites in Postman.\nImplemented unit and integration testing using Jest and React Testing Library to maintain code\nreliability across releases.\nContainerized multi-service applications using Dockerfiles and"
+    },
+    {
+        "id": "83ee166d-184c-428e-962f-6a7ec054fd35",
+        "file_name": "Sourabh Basarikatti - Full-Stack Developer CV .pdf",
+        "page": 1,
+        "chunk_number": 10,
+        "created_at": "2026-12-03T12:55:20.884071",
+        "text": "s in Postman.\nImplemented unit and integration testing using Jest and React Testing Library to maintain code\nreliability across releases.\nContainerized multi-service applications using Dockerfiles and Docker Compose for consistent\ndevelopment, testing, and production environments.\nIntegrated automated build, deployment, and rollback CI/CD pipelines using GitHub Actions, Jenkins,\nand GitLab CI/CD alongside Git branching and pull-request workflows.\nDeployed and managed cloud infrastructure on AWS EC2 (with IAM roles and Security Groups), S3\nbuckets (with lifecycle policies), and Route 53 DNS routing and health checks.\nCollaborated actively in Agile/Scrum ceremonies including Sprint Planning, daily stand-ups, code\nreviews, and retrospectives.\nPage 4 of 4"
+    }
+]
